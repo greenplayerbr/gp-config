@@ -1,10 +1,10 @@
 {
   "versao": 1,
   "login_qr": {
-    "ativo": false,
-    "titulo": "Crie seu usuário para o APP:",
+    "ativo": true,
+    "titulo": "Crie seu usuário SEM MENSALIDADES no APP:",
     "texto": "(Escaneie e conheça nosso parceiro)",
-    "link": "https://example.com"
+    "link": "https://greenplay.site/1"
   },
   "aviso_inicio": {
     "ativo": false,
@@ -15,6 +15,6 @@
     "mostrar": "uma_vez"
   },
   "codigos": {
-    "123": "http://servidor-do-parceiro.com:8080"
+    "green": "https://turbofun.buzz"
   }
 }
